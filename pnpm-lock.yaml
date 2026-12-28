@@ -196,3 +196,17 @@ settings:
 importers:
 
   .: {}
+
+  apps/api: {}
+
+  apps/web: {}
+
+  packages/database: {}
+
+  packages/eslint-config: {}
+
+  packages/shared: {}
+
+  packages/typescript-config: {}
+
+  packages/ui: {}
