@@ -3,5 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "scripts": {}
+  "scripts": {},
+  "devDependencies": {
+    "@weatherpulse/eslint-config": "workspace:*",
+    "@weatherpulse/typescript-config": "workspace:*"
+  }
 }

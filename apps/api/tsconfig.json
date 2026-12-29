@@ -1,0 +1,3 @@
+{
+  "extends": "@weatherpulse/typescript-config/node"
+}

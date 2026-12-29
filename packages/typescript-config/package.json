@@ -3,5 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "scripts": {}
+  "exports": {
+    "./base": "./tsconfig.base.json",
+    "./nextjs": "./nextjs.json",
+    "./node": "./node.json"
+  }
 }

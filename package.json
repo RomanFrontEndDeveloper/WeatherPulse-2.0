@@ -3,6 +3,18 @@
   "version": "1.0.0",
   "private": true,
   "packageManager": "pnpm@11.18.0",
-  "scripts": {},
-  "type": "module"
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test"
+  },
+  "type": "module",
+  "devDependencies": {
+    "eslint": "^10.17.0",
+    "prettier": "^3.10.3",
+    "turbo": "^2.11.17",
+    "typescript": "^6.0.3"
+  }
 }
