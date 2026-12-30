@@ -1,8 +1,9 @@
 export default function HomePage() {
   return (
-    <main>
-      <h1>WeatherPulse 2.0</h1>
-      <p>Welcome to Weather Intelligence Platform!</p>
+    <main className="min-h-screen bg-background px-4 py-8 text-foreground md:px-8">
+      <h1 className="text-3xl font-bold text-primary md:text-4xl">WeatherPulse 2.0</h1>
+
+      <p className="mt-4 text-base text-muted">Weather Intelligence Platform</p>
     </main>
   );
 }
