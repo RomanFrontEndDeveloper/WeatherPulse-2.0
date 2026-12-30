@@ -1,3 +1,109 @@
+# BLOCK 1. PROJECT FOUNDATION — LESSONS 1–6
+
+This block establishes the technical and architectural foundation of WeatherPulse 2.0. It covers software architecture, project planning, Git, Node.js, pnpm Workspaces, Turborepo, TypeScript, and code quality tools.
+
+## 1. Software Architecture Fundamentals
+
+**Topics:**
+
+- Monolith.
+- Modular Monolith.
+- Monorepo and Multirepo.
+- Software Architecture.
+- Core software architecture principles.
+
+**Result:** Understanding the project's architecture, its main components, and how they interact with each other.
+
+## 2. Project Requirements & Planning
+
+**Topics:**
+
+- Requirements definition.
+- Project scope.
+- Functional and non-functional requirements.
+- Feature planning.
+- WeatherPulse architecture planning.
+
+**Result:** Defined project requirements, scope, main functionality, and architectural direction.
+
+## 3. Git & GitHub
+
+**Topics:**
+
+- Git initialization.
+- GitHub repository.
+- Branches.
+- Commits.
+- Remote repositories.
+- `.gitignore`.
+- Basic Git workflow.
+
+**Result:** Created and configured the GitHub repository and established the basic version control workflow.
+
+## 4. Node.js, pnpm & Dependencies
+
+**Topics:**
+
+- Node.js.
+- npm and pnpm.
+- `package.json`.
+- Dependencies and devDependencies.
+- Scripts.
+- Lockfile.
+- Package versions and compatibility.
+
+**Result:** Configured the root Node.js project, installed pnpm, and learned how to manage project dependencies.
+
+## 5. Monorepo Initialization
+
+**Topics:**
+
+- Project initialization.
+- pnpm Workspaces.
+- Root `package.json`.
+- `pnpm-workspace.yaml`.
+- Creating `apps` and `packages`.
+
+**Result:** Created the initial WeatherPulse 2.0 monorepo structure with applications and shared packages.
+
+## 6. Turborepo, TypeScript & Code Quality
+
+**Topics:**
+
+- `turbo.json`.
+- Tasks and caching.
+- Shared TypeScript configuration.
+- TypeScript Strict Mode.
+- ESLint.
+- Prettier.
+- Shared packages.
+- Completing the base monorepo structure.
+
+**Result:** Configured Turborepo, shared TypeScript settings, ESLint, Prettier, and root scripts for managing the monorepo.
+
+---
+
+## BLOCK 1 — FINAL RESULT
+
+Completed the initial technical foundation of WeatherPulse 2.0:
+
+- Monorepo architecture established.
+- pnpm Workspaces configured.
+- Turborepo installed and configured.
+- Shared TypeScript configuration created.
+- TypeScript Strict Mode enabled.
+- ESLint configured.
+- Prettier configured.
+- Root scripts established.
+- Applications and shared packages initialized.
+- Git and GitHub workflow established.
+
+**Final outcome:** A structured monorepo with pnpm, Turborepo, shared configurations, and code quality tools, ready for the next development block.
+
+///////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////////////////////
+
 WEATHERPULSE 2.0 — MASTER PROJECT & LEARNING ROADMAP
 
 1. ГОЛОВНА МЕТА ПРОЄКТУ
