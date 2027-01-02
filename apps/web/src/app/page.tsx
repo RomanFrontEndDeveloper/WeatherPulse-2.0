@@ -3,6 +3,7 @@ import { WeatherCard } from '../features/weather/components/weather-card';
 import { CitySearch } from '../features/search/components/city-search';
 import { HourlyForecast } from '../features/weather/components/hourly-forecast';
 import { WeeklyForecast } from '../features/weather/components/weekly-forecast';
+import { TemperatureChart } from '../features/analytics/components/temperature-chart';
 
 export default function HomePage() {
   return (
@@ -27,6 +28,7 @@ export default function HomePage() {
         <WeatherCard title="Humidity" value="65" unit="%" />
         <WeatherCard title="Wind Speed" value="12" unit="km/h" />
       </div>
+      <TemperatureChart />
 
       <HourlyForecast />
       <WeeklyForecast />
