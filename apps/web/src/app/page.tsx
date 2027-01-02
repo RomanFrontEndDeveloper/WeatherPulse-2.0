@@ -1,3 +1,7 @@
+'use client';
+
+import { useState } from 'react';
+
 import { CurrentWeather } from '../features/weather/components/current-weather';
 import { WeatherCard } from '../features/weather/components/weather-card';
 import { CitySearch } from '../features/search/components/city-search';
@@ -6,21 +10,17 @@ import { WeeklyForecast } from '../features/weather/components/weekly-forecast';
 import { TemperatureChart } from '../features/analytics/components/temperature-chart';
 
 export default function HomePage() {
+  const [city, setCity] = useState('Khmelnytskyi');
   return (
     <main className="min-h-screen bg-background px-4 py-8 text-foreground md:px-8">
       <h1 className="text-3xl font-bold text-primary md:text-4xl">WeatherPulse 2.0</h1>
 
       <p className="mt-4 text-base text-muted">Weather Intelligence Platform</p>
 
-      <CitySearch />
+      <CitySearch onSearch={setCity} />
 
       <div className="mt-8">
-        <CurrentWeather
-          city="Khmelnytskyi, Ukraine"
-          temperature={18}
-          description="Partly cloudy"
-          feelsLike={16}
-        />
+        <CurrentWeather city={city} />
       </div>
 
       <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">

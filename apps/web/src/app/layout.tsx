@@ -4,6 +4,7 @@ import type { ReactNode } from 'react';
 
 import { Header } from '../components/layout/header';
 import { Footer } from '../components/layout/footer';
+import { QueryProvider } from '../providers/query-provider';
 
 export const metadata: Metadata = {
   title: 'WeatherPulse 2.0',
@@ -18,11 +19,13 @@ export default function RootLayout({
   return (
     <html lang="uk">
       <body>
-        <Header />
+        <QueryProvider>
+          <Header />
 
-        <main>{children}</main>
+          <main>{children}</main>
 
-        <Footer />
+          <Footer />
+        </QueryProvider>
       </body>
     </html>
   );

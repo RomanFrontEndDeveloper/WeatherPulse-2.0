@@ -1,29 +1,20 @@
+
 'use client';
 
-import { useState, useEffect } from 'react';
-import { useDebounce } from '../../../hooks/use-debounce';
+import { useState } from 'react';
 
-export function CitySearch() {
+type CitySearchProps = {
+  onSearch: (city: string) => void;
+};
+
+export function CitySearch({ onSearch }: CitySearchProps) {
   const [city, setCity] = useState('');
   const [error, setError] = useState('');
-
-  const debouncedCity = useDebounce(city, 500);
-
-  useEffect(() => {
-    if (debouncedCity.trim().length >= 2) {
-      console.log('Debounced city:', debouncedCity);
-    }
-  }, [debouncedCity]);
 
   function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
 
     const trimmedCity = city.trim();
-
-    if (!trimmedCity) {
-      setError('Please enter a city name.');
-      return;
-    }
 
     if (trimmedCity.length < 2) {
       setError('City name must contain at least 2 characters.');
@@ -31,7 +22,7 @@ export function CitySearch() {
     }
 
     setError('');
-    console.log('Searching for:', trimmedCity);
+    onSearch(trimmedCity);
   }
 
   return (
